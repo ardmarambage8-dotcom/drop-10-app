@@ -47,6 +47,10 @@ jobs:
             sed -i 's/id "com.android.application"/id "com.android.application"\n    id "com.google.gms.google-services"/' android/app/build.gradle
           fi
 
+      - name: Add WhatsApp Query to AndroidManifest
+        run: |
+          sed -i 's/<application/<queries>\n        <package android:name="com.whatsapp" \/>\n        <package android:name="com.whatsapp.w4b" \/>\n    <\/queries>\n    <application/' android/app/src/main/AndroidManifest.xml
+
       - name: Get Packages & Generate Icons
         run: |
           flutter pub get
