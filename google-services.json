@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "970199678000",
+    "firebase_url": "https://eagle-power-maduruoya-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "eagle-power-maduruoya",
+    "storage_bucket": "eagle-power-maduruoya.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:970199678000:android:e2c6a12364bfc8c52501f5",
+        "android_client_info": {
+          "package_name": "com.eaglepower.drop09"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgM926mvOjv83-wMwfcKNdau2W_BgW8qE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:970199678000:android:05b74f790b46d3b52501f5",
+        "android_client_info": {
+          "package_name": "com.eaglepower.drop10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgM926mvOjv83-wMwfcKNdau2W_BgW8qE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
